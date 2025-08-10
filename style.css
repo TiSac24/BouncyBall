@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.upperbody{
+    background-color: rgb(127, 208, 255);
+    width: 100vw;
+    height: 55vh;
+    position: fixed;
+    top:0px
+}
+.lowerbody{
+    background-color: brown;
+    width: 100vw;
+    height: 45vh;
+    display: grid;
+    grid-template-columns: repeat(10,1fr);
+    position: fixed;
+    bottom: 0px;
+
+}
+.box{
+    background-color: brown;
+    border: 1px solid white;
+}
+.ball{
+    background-color: red;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+    animation: bounceX, bounceY;
+    animation-duration: 3s, 1s;
+    animation-timing-function: linear, ease-out;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    animation-delay: 3s;
+}
+@keyframes bounceX {
+    from{
+        left: 2px;
+    }
+    to{
+        left: 1450px;
+    }
+}
+@keyframes bounceY {
+    from{
+        bottom: 0px;
+    }
+    to{
+        bottom:300px
+    }
+} 
